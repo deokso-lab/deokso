@@ -89,6 +89,7 @@ function selectItem(id) {
   if (!item) return;
   $(".app-shell").classList.remove("map-mode");
   search.disabled = false;
+  $(".workspace").classList.toggle("mobile-item-selected", window.innerWidth <= 760);
   document.querySelectorAll(".rail-button").forEach((button) => button.classList.toggle("active", button.dataset.view === state.scope));
   $(".detail-pane").classList.add("item-selected");
   const caution = item.precautions || item.precaution;
@@ -105,11 +106,12 @@ function selectItem(id) {
     <p class="data-note">학교 보유 정보는 등록된 장비 목록 기준입니다. 일반적인 장비 설명과 실제 보유 수량은 별도로 확인해 주세요.</p>`;
   $("#crumbLabel").textContent = areaLabel(item._room);
   renderList();
-  if (window.innerWidth <= 760) $("#detailPane").scrollIntoView({ behavior: "smooth", block: "start" });
+  if (window.innerWidth <= 760) window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function clearSelection() {
   state.selectedId = null;
+  $(".workspace").classList.remove("mobile-item-selected");
   $(".detail-pane").classList.remove("item-selected");
   $("#detailHeading").textContent = "장비를 선택해 주세요";
   $("#recordId").textContent = "선택된 항목 없음";
@@ -127,6 +129,7 @@ function renderChart() {
 }
 
 function setScope(scope) {
+  if ($(".workspace").classList.contains("mobile-item-selected")) clearSelection();
   $(".app-shell").classList.remove("map-mode");
   search.disabled = false;
   state.scope = scope;
@@ -146,8 +149,7 @@ function setScope(scope) {
 document.querySelectorAll("[data-view]").forEach((button) => button.addEventListener("click", () => {
   const scope = button.dataset.view;
   if (scope === "maps") {
-    state.selectedId = null;
-    $(".detail-pane").classList.remove("item-selected");
+    clearSelection();
     $(".app-shell").classList.add("map-mode");
     search.disabled = true;
     $("#crumbLabel").textContent = "실험실 배치도";
@@ -164,6 +166,11 @@ $("#homeLogo").addEventListener("click", (event) => {
   state.selectedId = null;
   setScope("all");
   clearSelection();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+$("#mobileBack").addEventListener("click", () => {
+  clearSelection();
+  renderList();
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
 document.querySelectorAll("[data-scope]").forEach((button) => button.addEventListener("click", () => setScope(button.dataset.scope)));
