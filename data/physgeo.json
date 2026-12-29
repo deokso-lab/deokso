@@ -1,0 +1,898 @@
+[
+  {
+    "name": "진자 모형",
+    "category": "실험기구",
+    "location": "가 장 첫번째 칸",
+    "description": "단진자의 주기 및 역학적 에너지 보존을 탐구하는 모형입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "아두이노 실험 키트",
+    "category": "전자/코딩",
+    "location": "가 장 두번째 칸",
+    "description": "센서 제어 및 기초 전자 회로 실습용 아두이노 키트입니다.",
+    "quantity": 1,
+    "precaution": "합선(쇼트)으로 인한 보드 손상에 주의하세요."
+  },
+  {
+    "name": "어댑터",
+    "category": "전원/배터리",
+    "location": "가 장 두번째, 세번째 칸",
+    "description": "실험 기구에 전력을 공급하기 위한 전원 어댑터입니다.",
+    "quantity": 1,
+    "precaution": "젖은 손으로 만지지 말고 정격 전압을 확인하세요."
+  },
+  {
+    "name": "AA 건전지",
+    "category": "전원/배터리",
+    "location": "가 장 세번째, 네번째 칸",
+    "description": "회로 및 실험 장치에 사용되는 AA 규격 건전지입니다.",
+    "quantity": 1,
+    "precaution": "극성(+, -)을 확인하고 폐건전지는 지정 수거함에 버리세요."
+  },
+  {
+    "name": "AAA 건전지",
+    "category": "전원/배터리",
+    "location": "가 장 세번째 칸",
+    "description": "소형 실험 장치에 사용되는 AAA 규격 건전지입니다.",
+    "quantity": 1,
+    "precaution": "극성(+, -)을 확인하고 폐건전지는 지정 수거함에 버리세요."
+  },
+  {
+    "name": "9V 건전지",
+    "category": "전원/배터리",
+    "location": "가 장 세번째 칸",
+    "description": "회로 실험 등에 사용되는 9V 사각 건전지입니다.",
+    "quantity": 1,
+    "precaution": "단자가 금속에 닿아 단락되지 않도록 주의하세요."
+  },
+  {
+    "name": "집게 전선",
+    "category": "전기/전자",
+    "location": "가 장 세번째 칸",
+    "description": "회로 소자와 전원을 간편하게 연결하는 악어집게 전선입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "점퍼 전선",
+    "category": "전기/전자",
+    "location": "가 장 세번째 칸",
+    "description": "브레드보드 및 아두이노 연결에 사용하는 전선입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "코일",
+    "category": "전기/전자",
+    "location": "가 장 세번째 칸",
+    "description": "전자기 유도 및 자기장 실험에 사용하는 도선 코일입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "태양전지 실험세트",
+    "category": "에너지/전기",
+    "location": "가 장 네번째 칸",
+    "description": "빛 에너지를 전기 에너지로 변환하는 실험 세트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "디지털 멀티미터",
+    "category": "측정기구",
+    "location": "가 장 네번째 칸",
+    "description": "전압, 전류, 저항을 디지털 수치로 측정하는 기기입니다.",
+    "quantity": 1,
+    "precaution": "측정하려는 대상(전압/전류/저항)에 맞게 다이얼을 정확히 설정하세요."
+  },
+  {
+    "name": "직류 전원 공급장치",
+    "category": "전원/배터리",
+    "location": "가 장 다섯번째, 여섯번째 칸",
+    "description": "실험 회로에 안정적인 직류 전압과 전류를 공급하는 장치입니다.",
+    "quantity": 1,
+    "precaution": "과전류 및 감전에 주의하고 사용 전 전압 다이얼을 0으로 맞추세요."
+  },
+  {
+    "name": "건전지 홀더",
+    "category": "전기/전자",
+    "location": "가 장 다섯번째 칸",
+    "description": "건전지를 장착하여 회로에 연결할 수 있게 하는 홀더입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "전기 회로용 스위치",
+    "category": "전기/전자",
+    "location": "가 장 여섯번째 칸",
+    "description": "전기 회로의 전류 흐름을 개폐하는 스위치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "소형 변압기",
+    "category": "전기/전자",
+    "location": "가 장 일곱번째 칸",
+    "description": "교류 전압을 승압 또는 강압하는 원리를 알아보는 변압기입니다.",
+    "quantity": 1,
+    "precaution": "고전압 출력 가능성에 주의하고 통전 중 단자를 만지지 마세요."
+  },
+  {
+    "name": "슬라이드 저항기",
+    "category": "전기/전자",
+    "location": "가 장 일곱번째 칸",
+    "description": "도선의 길이를 조절하여 저항값을 연속적으로 변화시키는 장치입니다.",
+    "quantity": 1,
+    "precaution": "통전 중 열이 발생할 수 있으므로 화상에 주의하세요."
+  },
+  {
+    "name": "진자 모형",
+    "category": "실험기구",
+    "location": "나 장 첫번째 칸",
+    "description": "진자 운동 실험에 사용하는 모형입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "말굽 자석",
+    "category": "실험기구",
+    "location": "나 장 두번째 칸",
+    "description": "자기장 및 전자기력 실험에 사용하는 U자형 자석입니다.",
+    "quantity": 1,
+    "precaution": "전자기기나 마그네틱 카드 근처에 두지 마세요."
+  },
+  {
+    "name": "전자기 유도 전기 발전 실험 장치",
+    "category": "실험기구",
+    "location": "나 장 두번째 칸",
+    "description": "전자기 유도 현상을 통해 전기가 생성되는 과정을 관찰하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "금속박 검전기",
+    "category": "실험기구",
+    "location": "나 장 두번째 칸",
+    "description": "물체의 대전 여부와 전하의 종류를 확인하는 검전기입니다.",
+    "quantity": 1,
+    "precaution": "내부 금속박이 찢어지거나 유리병이 파손되지 않도록 주의하세요."
+  },
+  {
+    "name": "전자석 흡인력 실험장치",
+    "category": "실험기구",
+    "location": "나 장 두번째 칸",
+    "description": "전류의 세기나 코일의 감은 수에 따른 전자석의 세기를 측정하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "정전기 실험용 스탠드",
+    "category": "실험기구",
+    "location": "나 장 두번째 칸",
+    "description": "정전기 유도 및 마찰 전기 실험 시 대전체를 고정하는 스탠드입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "전류 전압계",
+    "category": "측정기구",
+    "location": "나 장 세번째 칸",
+    "description": "회로의 전류와 전압을 측정하는 계측기입니다.",
+    "quantity": 1,
+    "precaution": "전류계는 직렬, 전압계는 병렬로 연결하세요."
+  },
+  {
+    "name": "직류 전류계",
+    "category": "측정기구",
+    "location": "나 장 세번째 칸",
+    "description": "직류 회로에 흐르는 전류의 세기를 측정하는 장치입니다.",
+    "quantity": 1,
+    "precaution": "반드시 회로에 직렬로 연결하고 최대 허용 전류를 초과하지 마세요."
+  },
+  {
+    "name": "솔래노이드 코일",
+    "category": "전기/전자",
+    "location": "나 장 세번째 칸",
+    "description": "원통형으로 감아 균일한 자기장을 형성하는 코일입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "검전기",
+    "category": "실험기구",
+    "location": "나 장 세번째 칸",
+    "description": "정전기 및 대전 상태를 확인하는 실험기구입니다.",
+    "quantity": 1,
+    "precaution": "충격으로 유리가 깨지지 않도록 주의하세요."
+  },
+  {
+    "name": "솔래노이드 코일",
+    "category": "전기/전자",
+    "location": "나 장 세번째 칸",
+    "description": "자기장 및 전자기 유도 실험용 솔레노이드 코일입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "자화기",
+    "category": "실험기구",
+    "location": "나 장 네번째 칸",
+    "description": "약해진 자석의 자성을 복원하거나 금속을 자화시키는 장치입니다.",
+    "quantity": 1,
+    "precaution": "강한 자기장이 발생하므로 전자기기와 멀리 두세요."
+  },
+  {
+    "name": "전자 실험세트 (발전기 원리)",
+    "category": "실험기구",
+    "location": "나 장 네번째 칸",
+    "description": "발전기의 작동 원리를 실습하는 전자 실험 세트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "광전류 실험 장치",
+    "category": "실험기구",
+    "location": "나 장 다섯번째 칸",
+    "description": "빛의 세기와 진동수에 따른 광전류를 측정하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "광점류 실험 장치",
+    "category": "실험기구",
+    "location": "나 장 여섯번째 칸",
+    "description": "광전류(광점류) 특성을 탐구하는 실험 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "마찰전기 실험세트",
+    "category": "실험기구",
+    "location": "나 장 일곱번째 칸",
+    "description": "서로 다른 물체를 마찰시켜 발생하는 정전기를 탐구하는 세트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "저항 상자",
+    "category": "전기/전자",
+    "location": "나 장 일곱번째 칸",
+    "description": "정밀한 저항값을 선택하여 회로에 연결하는 저항 상자입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "휘이스톤 브릿지",
+    "category": "측정기구",
+    "location": "나 장 일곱번째 칸",
+    "description": "미지 저항의 값을 정밀하게 측정하기 위한 회로 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "오옴의 법칙 설명기",
+    "category": "실험기구",
+    "location": "나 장 일곱번째 칸",
+    "description": "전압, 전류, 저항 간의 관계(옴의 법칙)를 실험하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "전자기 유도 실험 장치",
+    "category": "실험기구",
+    "location": "다 장 첫번째 칸",
+    "description": "자기장 변화에 따른 유도 전류 발생을 관찰하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "아두이노 작품",
+    "category": "전자/코딩",
+    "location": "다 장 두번째 칸",
+    "description": "학생들이 제작한 아두이노 기반 결과물입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "줄자",
+    "category": "측정기구",
+    "location": "다 장 세번째 칸",
+    "description": "길이 및 거리를 측정하는 도구입니다.",
+    "quantity": 1,
+    "precaution": "감길 때 금속 줄에 손을 베이지 않도록 주의하세요."
+  },
+  {
+    "name": "파동 실험용 용수철",
+    "category": "실험기구",
+    "location": "다 장 세번째 칸",
+    "description": "횡파와 종파의 진행, 반사, 간섭을 관찰하는 긴 용수철입니다.",
+    "quantity": 1,
+    "precaution": "용수철이 엉키거나 과도하게 늘어나 변형되지 않게 주의하세요."
+  },
+  {
+    "name": "속력 측정기",
+    "category": "측정기구",
+    "location": "다 장 네번째 칸",
+    "description": "이동하는 물체의 속력을 측정하는 센서 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "추, 금속 구",
+    "category": "실험기구",
+    "location": "다 장 네번째 칸",
+    "description": "역학, 충돌, 진자 실험에 사용하는 질량 추와 금속 구입니다.",
+    "quantity": 1,
+    "precaution": "발등에 떨어뜨리거나 굴러가지 않도록 주의하세요."
+  },
+  {
+    "name": "자유 낙하 실험 세트",
+    "category": "실험기구",
+    "location": "다 장 네번째 칸",
+    "description": "중력 가속도 및 자유 낙하 운동을 측정하는 실험 세트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "양팔저울",
+    "category": "측정기구",
+    "location": "다 장 네번째 칸",
+    "description": "물체의 질량을 분동과 비교하여 측정하는 저울입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "시간 기록계",
+    "category": "측정기구",
+    "location": "다 장 네번째 칸",
+    "description": "일정 시간 간격으로 종이테이프에 타점을 찍어 운동을 분석하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "동시낙하 실험장치",
+    "category": "실험기구",
+    "location": "다 장 다섯번째 칸",
+    "description": "자유 낙하와 수평 투사 운동이 동시에 떨어짐을 확인하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "뉴톤 저울",
+    "category": "측정기구",
+    "location": "다 장 다섯번째 칸",
+    "description": "힘의 크기(N)를 측정하는 용수철저울입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "디지털 여행용 저울",
+    "category": "측정기구",
+    "location": "다 장 다섯번째 칸",
+    "description": "물체를 고리에 걸어 무게를 측정하는 디지털 저울입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "역학용 수레",
+    "category": "실험기구",
+    "location": "다 장 여섯번째, 일곱번째 칸",
+    "description": "운동량 보존 및 등가속도 운동 실험에 사용하는 수레입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "클램프",
+    "category": "실험기구",
+    "location": "다 장 일곱번째 칸",
+    "description": "실험 장치나 지지대를 책상이나 스탠드에 고정하는 도구입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "투명반원틀",
+    "category": "광학/파동",
+    "location": "라 장 다섯번째 칸",
+    "description": "빛의 굴절과 전반사를 관찰하는 반원형 투명 실험틀입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "꼬마전구",
+    "category": "전기/전자",
+    "location": "라 장 여섯번째 칸",
+    "description": "간단한 전기 회로 구성에 사용하는 소형 전구입니다.",
+    "quantity": 1,
+    "precaution": "파손 시 유리 파편에 주의하세요."
+  },
+  {
+    "name": "형광물질",
+    "category": "시약/재료",
+    "location": "라 장 여섯번째 칸",
+    "description": "자외선 등 특정 파장의 빛을 흡수해 발광하는 물질입니다.",
+    "quantity": 1,
+    "precaution": "흡입하거나 피부에 닿지 않도록 주의하세요."
+  },
+  {
+    "name": "홀로그램 키트",
+    "category": "광학/파동",
+    "location": "라 장 세번째 칸",
+    "description": "빛의 간섭과 회절을 활용한 홀로그램 관찰 키트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "종이사포",
+    "category": "공구/소모품",
+    "location": "라 장 세번째 칸",
+    "description": "표면을 연마하거나 마찰력 실험에 사용하는 사포입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "진공실험장치",
+    "category": "실험기구",
+    "location": "라 장 세번째 칸",
+    "description": "내부 공기를 빼내어 진공 상태에서의 물리 현상을 관찰하는 장치입니다.",
+    "quantity": 1,
+    "precaution": "압력 차로 인한 용기 파손 위험이 있으므로 균열 여부를 확인하세요."
+  },
+  {
+    "name": "소음측정기",
+    "category": "측정기구",
+    "location": "라 장 네번째 칸",
+    "description": "소리의 크기(dB)를 측정하는 계측기입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "도플러효과장치",
+    "category": "광학/파동",
+    "location": "라 장 네번째 칸",
+    "description": "음원의 이동에 따른 진동수 변화(도플러 효과)를 관찰하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "스프링 디바이더",
+    "category": "측정기구",
+    "location": "라 장 네번째 칸",
+    "description": "길이나 간격을 정밀하게 옮기거나 분할할 때 사용하는 기구입니다.",
+    "quantity": 1,
+    "precaution": "끝이 날카로우므로 찔리지 않도록 주의하세요."
+  },
+  {
+    "name": "투명필름",
+    "category": "소모품",
+    "location": "라 장 네번째 칸",
+    "description": "빛 투과나 모형 제작 등에 활용하는 투명 필름입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "오실로스코프",
+    "category": "측정기구",
+    "location": "라 장 네번째 칸",
+    "description": "전기 신호의 시간에 따른 파형 변화를 화면으로 관찰하는 장치입니다.",
+    "quantity": 1,
+    "precaution": "정밀 고가 장비이므로 충격과 과전압 입력을 피하세요."
+  },
+  {
+    "name": "비열측정용물체",
+    "category": "실험기구",
+    "location": "라 장 네번째 칸",
+    "description": "물질의 비열을 비교·측정하기 위한 시료 물체입니다.",
+    "quantity": 1,
+    "precaution": "가열 후 매우 뜨거우므로 집게를 사용하세요."
+  },
+  {
+    "name": "유리주사기",
+    "category": "유리기구",
+    "location": "라 장 네번째 칸",
+    "description": "기체 부피 및 압력 실험(보일의 법칙 등)에 사용하는 유리 주사기입니다.",
+    "quantity": 1,
+    "precaution": "파손 시 베일 위험이 있으니 강한 충격을 주지 마세요."
+  },
+  {
+    "name": "시약 보관용기",
+    "category": "보관용기",
+    "location": "라 장 네번째 칸",
+    "description": "실험용 시약이나 샘플을 안전하게 담아 보관하는 용기입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "스마트팜 수분공급 키트",
+    "category": "전자/코딩",
+    "location": "라 장 세번째 칸",
+    "description": "토양 습도 센서와 펌프를 이용한 자동 급수 실험 키트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "투명용기",
+    "category": "보관용기",
+    "location": "라 장 세번째 칸",
+    "description": "액체나 고체를 담아 내부를 관찰할 수 있는 투명 용기입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "망간건전지",
+    "category": "전원/배터리",
+    "location": "라 장 세번째 칸",
+    "description": "저전력 회로 실험 등에 쓰이는 망간 건전지입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "미니드라이버",
+    "category": "공구",
+    "location": "라 장 세번째 칸",
+    "description": "정밀 나사를 조이거나 풀 때 사용하는 소형 드라이버입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "LCD 디스플레이 모듈",
+    "category": "전자/코딩",
+    "location": "라 장 세번째 칸",
+    "description": "아두이노 등에 연결하여 텍스트나 수치를 출력하는 모듈입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "3중빔저울",
+    "category": "측정기구",
+    "location": "라 장 첫번째 칸",
+    "description": "세 개의 눈금대와 추를 이용해 물체의 질량을 측정하는 저울입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "USB 케이블",
+    "category": "전자/코딩",
+    "location": "라 장 두번째 칸",
+    "description": "전원 공급 및 데이터 통신용 케이블입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "직사광원장치",
+    "category": "광학/파동",
+    "location": "라 장 여섯번째 칸",
+    "description": "직진하는 광선을 방출하여 빛의 반사와 굴절 실험에 사용하는 장치입니다.",
+    "quantity": 1,
+    "precaution": "광원을 맨눈으로 직접 응시하지 마세요."
+  },
+  {
+    "name": "삼각프리즘",
+    "category": "광학/파동",
+    "location": "라 장 다섯번째 칸",
+    "description": "빛의 분산과 스펙트럼을 관찰하는 유리 프리즘입니다.",
+    "quantity": 1,
+    "precaution": "모서리 파손 및 유리 깨짐에 주의하세요."
+  },
+  {
+    "name": "편광판",
+    "category": "광학/파동",
+    "location": "라 장 다섯번째 칸",
+    "description": "특정 방향으로 진동하는 빛만 통과시켜 편광 현상을 관찰하는 판입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "UV램프",
+    "category": "광학/파동",
+    "location": "라 장 다섯번째 칸",
+    "description": "자외선을 방출하는 램프입니다.",
+    "quantity": 1,
+    "precaution": "자외선으로 인해 눈과 피부가 손상될 수 있으니 직접 보거나 장시간 노출하지 마세요."
+  },
+  {
+    "name": "레저광학대",
+    "category": "광학/파동",
+    "location": "라 장 여섯번째 칸",
+    "description": "레이저와 렌즈, 거울을 정렬하여 광학 실험을 진행하는 광학대입니다.",
+    "quantity": 1,
+    "precaution": "레이저 빛이 눈에 직접 닿지 않도록 각별히 주의하세요."
+  },
+  {
+    "name": "광학실험장치세트",
+    "category": "광학/파동",
+    "location": "라 장 여섯번째 칸",
+    "description": "렌즈, 거울, 광원 등을 포함한 종합 광학 실험 세트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "열제본 표지",
+    "category": "사무/소모품",
+    "location": "마 장 첫번째 칸",
+    "description": "보고서나 자료를 열제본할 때 사용하는 표지입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "코팅기",
+    "category": "사무기기",
+    "location": "마 장 첫번째 칸",
+    "description": "문서나 라벨을 필름으로 코팅하는 기기입니다.",
+    "quantity": 1,
+    "precaution": "작동 중 투입구 주변이 매우 뜨거우므로 화상에 주의하세요."
+  },
+  {
+    "name": "프린터기",
+    "category": "사무기기",
+    "location": "마 장 첫번째 칸",
+    "description": "실험 자료 및 보고서를 출력하는 프린터입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "마인드스톰",
+    "category": "로봇/코딩",
+    "location": "마 장 두번째, 세번째, 네번째 칸",
+    "description": "레고 기반의 프로그래밍 가능한 교육용 로봇 키트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "드론",
+    "category": "로봇/코딩",
+    "location": "마 장 세번째 칸",
+    "description": "비행 역학 및 코딩 실습용 드론입니다.",
+    "quantity": 1,
+    "precaution": "회전하는 프로펠러에 손이나 얼굴이 닿지 않도록 안전거리를 유지하세요."
+  },
+  {
+    "name": "마퀸 플러스",
+    "category": "로봇/코딩",
+    "location": "마 장 다섯번째 칸",
+    "description": "마이크로비트 기반의 교육용 로봇 교구입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "자이로스코프",
+    "category": "실험기구",
+    "location": "마 장 여섯번째 칸",
+    "description": "각운동량 보존과 세차 운동을 관찰하는 회전 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "노마드파워볼프로",
+    "category": "실험기구",
+    "location": "마 장 여섯번째 칸",
+    "description": "자이로 원리를 이용한 회전력 체험 기구입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "스탠드밑판",
+    "category": "실험기구",
+    "location": "마 장 여섯번째 칸",
+    "description": "실험용 스탠드의 하단을 지지하는 받침판입니다.",
+    "quantity": 1,
+    "precaution": "무거우므로 발등에 떨어지지 않도록 주의하세요."
+  },
+  {
+    "name": "스탠드 철제",
+    "category": "실험기구",
+    "location": "마 장 일곱번째 칸",
+    "description": "각종 실험 기구를 높이별로 고정하는 철제 스탠드 봉입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "수면파투영장치",
+    "category": "광학/파동",
+    "location": "바 사 선반 위",
+    "description": "수면 위의 파동(간섭, 회절, 반사)을 스크린에 투영해 관찰하는 장치입니다.",
+    "quantity": 1,
+    "precaution": "물과 전기를 함께 사용하므로 누전 및 감전에 주의하세요."
+  },
+  {
+    "name": "변성암 표본",
+    "category": "지구과학/표본",
+    "location": "바 장 첫번째 칸",
+    "description": "열과 압력을 받아 변성된 암석의 종류를 관찰하는 표본입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "화성암 표본",
+    "category": "지구과학/표본",
+    "location": "바 장 두번째 칸",
+    "description": "마그마가 냉각되어 형성된 화성암의 특징을 관찰하는 표본입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "화산 분출물",
+    "category": "지구과학/표본",
+    "location": "바 장 두번째 칸",
+    "description": "화산 활동으로 분출된 화산쇄설물 및 암석 표본입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "퇴적암 표본",
+    "category": "지구과학/표본",
+    "location": "바 장 세번째 칸",
+    "description": "퇴적 작용으로 형성된 암석을 관찰하는 표본입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "지질조사세트",
+    "category": "지구과학/측정",
+    "location": "바 장 네번째 칸",
+    "description": "야외 지질 조사 및 암석 관찰에 필요한 장비 세트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "전향력 실험장치",
+    "category": "지구과학/실험",
+    "location": "바 장 다섯번째 칸",
+    "description": "지구 자전에 의해 발생하는 전향력(코리올리 힘)을 확인하는 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "회전원판실험장치",
+    "category": "지구과학/실험",
+    "location": "바 장 다섯번째 칸",
+    "description": "회전 좌표계에서의 물체 운동을 관찰하는 실험 장치입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "노끈",
+    "category": "소모품",
+    "location": "사 장 첫번째 칸",
+    "description": "실험 장치 고정 및 측정 보조에 사용하는 노끈입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "화석 표본",
+    "category": "지구과학/표본",
+    "location": "사 장 첫번째 칸",
+    "description": "지질 시대 생물의 흔적을 관찰하는 화석 표본입니다.",
+    "quantity": 1,
+    "precaution": "파손 시 복구가 어려우므로 떨어뜨리지 마세요."
+  },
+  {
+    "name": "역단층 모형",
+    "category": "지구과학/모형",
+    "location": "사 장 첫번째 칸",
+    "description": "횡압력에 의해 상반이 위로 올라간 역단층 구조 모형입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "경사습곡 모형",
+    "category": "지구과학/모형",
+    "location": "사 장 첫번째 칸",
+    "description": "습곡축면이 기울어진 경사습곡 지질 구조 모형입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "스마트공기질측정기",
+    "category": "측정기구",
+    "location": "사 장 첫번째 칸",
+    "description": "미세먼지, 이산화탄소 등 공기질 수치를 측정하는 기기입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "천체투영프로젝터",
+    "category": "지구과학/관측",
+    "location": "사 장 첫번째 칸",
+    "description": "별자리와 천체 운동을 실내에 투영해 관찰하는 프로젝터입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "온도계",
+    "category": "측정기구",
+    "location": "사 장 두번째 칸",
+    "description": "온도를 측정하는 기구입니다.",
+    "quantity": 1,
+    "precaution": "유리 온도계인 경우 파손 및 액체 누출에 주의하세요."
+  },
+  {
+    "name": "조도계",
+    "category": "측정기구",
+    "location": "사 장 두번째 칸",
+    "description": "빛의 밝기(조도, lux)를 측정하는 기기입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "기압고온온도시계",
+    "category": "측정기구",
+    "location": "사 장 두번째 칸",
+    "description": "기압, 온도, 시간 등을 복합적으로 측정하는 기기입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "낚시줄",
+    "category": "소모품",
+    "location": "사 장 두번째 칸",
+    "description": "진자 실험이나 모형 고정 등에 사용하는 투명 줄입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "케플러 망원경 만들기 세트",
+    "category": "지구과학/관측",
+    "location": "사 장 두번째 칸",
+    "description": "두 개의 볼록렌즈를 이용해 케플러식 굴절 망원경을 만드는 세트입니다.",
+    "quantity": 1,
+    "precaution": "망원경으로 태양을 절대 직접 보지 마세요."
+  },
+  {
+    "name": "나침반",
+    "category": "측정기구",
+    "location": "사 장 두번째 칸",
+    "description": "방위 및 자기장 방향을 확인하는 나침반입니다.",
+    "quantity": 1,
+    "precaution": "강한 자석 근처에 두면 자침의 극성이 바뀔 수 있습니다."
+  },
+  {
+    "name": "캠퍼스",
+    "category": "측정기구",
+    "location": "사 장 두번째 칸",
+    "description": "원을 그리거나 거리를 옮길 때 사용하는 컴퍼스입니다.",
+    "quantity": 1,
+    "precaution": "바늘 끝이 뾰족하므로 다치지 않도록 주의하세요."
+  },
+  {
+    "name": "외측 마이크로미터",
+    "category": "측정기구",
+    "location": "사 장 두번째 칸",
+    "description": "얇은 물체나 구의 외경을 정밀하게 측정하는 기구입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "라텍스 장갑",
+    "category": "안전장비",
+    "location": "사 장 세번째 칸",
+    "description": "실험 시 손을 보호하기 위한 일회용 장갑입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "화석 표본",
+    "category": "지구과학/표본",
+    "location": "사 장 세번째 칸",
+    "description": "지질 시대 생물 화석 표본입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "매직 칵테일",
+    "category": "실험키트",
+    "location": "사 장 세번째 칸",
+    "description": "밀도 차나 색 변화를 활용한 과학 실험 키트입니다.",
+    "quantity": 1,
+    "precaution": "시료를 절대 마시지 마세요."
+  },
+  {
+    "name": "친환경 물병",
+    "category": "실험재료",
+    "location": "사 장 세번째 칸",
+    "description": "생분해성 소재 등 친환경 관련 탐구용 물병입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "와이파워",
+    "category": "실험기구",
+    "location": "사 장 세번째 칸",
+    "description": "에너지 변환 및 전력 실험 관련 교구입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "요소결정나무",
+    "category": "실험키트",
+    "location": "사 장 세번째 칸",
+    "description": "요소 용액의 재결정 현상을 이용해 결정 나무를 만드는 키트입니다.",
+    "quantity": 1,
+    "precaution": "용액이 피부나 눈에 닿지 않도록 주의하세요."
+  },
+  {
+    "name": "지질조사세트",
+    "category": "지구과학/측정",
+    "location": "사 장 네번째 칸",
+    "description": "지질 탐사용 도구 세트입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "편광 현미경",
+    "category": "지구과학/관측",
+    "location": "사 장 네번째 칸",
+    "description": "광물 박편의 광학적 성질과 결정 구조를 관찰하는 현미경입니다.",
+    "quantity": 1,
+    "precaution": "정밀 광학 기기이므로 렌즈에 손대지 말고 이동 시 두 손으로 받쳐 드세요."
+  },
+  {
+    "name": "광물박편",
+    "category": "지구과학/표본",
+    "location": "아 장 첫번째 칸",
+    "description": "편광 현미경으로 관찰할 수 있도록 얇게 연마한 광물 표본입니다.",
+    "quantity": 1,
+    "precaution": "유리 슬라이드가 얇아 쉽게 깨지므로 가장자리를 잡으세요."
+  },
+  {
+    "name": "광물 표본",
+    "category": "지구과학/표본",
+    "location": "아 장 첫번째 칸",
+    "description": "다양한 조암 광물의 색, 조흔색, 굳기 등을 관찰하는 표본입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "운모박편",
+    "category": "지구과학/표본",
+    "location": "아 장 첫번째 칸",
+    "description": "쪼개짐 특성과 광학적 성질 관찰용 운모 박편입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "주향이동단층 모형",
+    "category": "지구과학/모형",
+    "location": "아 장 두번째 칸",
+    "description": "지층이 수평 방향으로 어긋난 주향이동단층 모형입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "횡와습곡 모형",
+    "category": "지구과학/모형",
+    "location": "아 장 두번째 칸",
+    "description": "습곡축면이 거의 수평으로 누운 횡와습곡 모형입니다.",
+    "quantity": 1
+  },
+  {
+    "name": "정단층 모형",
+    "category": "지구과학/모형",
+    "location": "아 장 두번째 칸",
+    "description": "장력에 의해 상반이 아래로 내려간 정단층 모형입니다.",
+    "quantity": 1
+  }
+]
