@@ -4,14 +4,18 @@
     "category": "실험기구",
     "location": "A장 왼쪽 첫번째 칸",
     "description": "피펫에 끼워 액체를 안전하고 정확하게 흡입·배출하는 도구입니다.",
-    "quantity": 2
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=18cLBrRmAu0",
+    "video_title": null
   },
   {
-    "name": "시험간대",
+    "name": "시험관대",
     "category": "실험기구",
     "location": "A장 왼쪽 두번째 칸",
     "description": "시험관을 안전하게 세워 보관하는 거치대입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=F0Uej4X_4AM",
+    "video_title": "목재 시험관대를 사용해보세요!"
   },
   {
     "name": "증발 접시",
@@ -19,21 +23,27 @@
     "location": "A장 왼쪽 세번째 칸",
     "description": "용액을 가열해 용매를 증발시키고 고체 용질을 얻을 때 사용하는 접시입니다.",
     "quantity": 1,
-    "precaution": "가열 후 매우 뜨거우므로 도가니 집게를 사용하고 급랭하지 마세요."
+    "precaution": "가열 후 매우 뜨거우므로 도가니 집게를 사용하고 급랭하지 마세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=GPcQIw-HKUk",
+    "video_title": "[티솔루션] 중학과학1 4단원 2차시 에탄올의 증발 현상 관찰하기 탐구과정"
   },
   {
     "name": "막자 사발",
     "category": "실험기구",
     "location": "A장 왼쪽 세번째 칸",
     "description": "고체 시료를 곱게 갈 때 사용하는 사발입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=ZpCUQjdkf_k",
+    "video_title": null
   },
   {
     "name": "막자",
     "category": "실험기구",
     "location": "A장 왼쪽 세번째 칸",
     "description": "막자 사발과 함께 고체 시료를 분쇄할 때 사용하는 막대입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=GLaZZR2EwBA",
+    "video_title": "[#안전요정안요] 안전한 과학실험을 위해! 안요😈가 알려주는 과학실 안전수칙! 🧪 | 안전한TV"
   },
   {
     "name": "전자 저울",
@@ -41,21 +51,27 @@
     "location": "A장 왼쪽 네번째 칸",
     "description": "시료의 질량을 정밀하게 측정하는 디지털 저울입니다.",
     "quantity": 1,
-    "precaution": "최대 허용 무게를 초과하지 말고 수평을 맞춘 뒤 영점 조절을 하세요."
+    "precaution": "최대 허용 무게를 초과하지 말고 수평을 맞춘 뒤 영점 조절을 하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=3JW9p4gRBQY",
+    "video_title": null
   },
   {
     "name": "실습용 여과지",
     "category": "소모품",
     "location": "A장 왼쪽 다섯번째 칸",
     "description": "액체와 고체 입자를 분리하는 거름 실험용 종이입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=_fCb6pZLN5w",
+    "video_title": null
   },
   {
     "name": "집게",
     "category": "실험기구",
     "location": "A장 오른쪽 첫번째 칸",
     "description": "가열된 기구나 시료를 안전하게 잡을 때 사용하는 도구입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=PtVsVRycrcI",
+    "video_title": "[과학실험 제작] SA 안전집게 2in1 터치 전기박사(목걸이형)"
   },
   {
     "name": "시험관",
@@ -63,7 +79,9 @@
     "location": "A장 오른쪽 두번째 칸",
     "description": "소량의 액체나 고체 시료를 반응·가열할 때 사용하는 유리관입니다.",
     "quantity": 1,
-    "precaution": "가열 시 입구가 사람을 향하지 않게 하고 파손에 주의하세요."
+    "precaution": "가열 시 입구가 사람을 향하지 않게 하고 파손에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=KY1z7FZoTPc",
+    "video_title": "실험실 기본기 - 11. 시험관 사용법"
   },
   {
     "name": "유리 깔대기",
@@ -71,7 +89,9 @@
     "location": "A장 오른쪽 세번째 칸",
     "description": "액체를 옮겨 담거나 여과지와 함께 거름 장치로 사용하는 기구입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 시 베일 위험이 있으므로 충격을 주지 마세요."
+    "precaution": "유리 파손 시 베일 위험이 있으므로 충격을 주지 마세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=_fCb6pZLN5w",
+    "video_title": null
   },
   {
     "name": "pH 미터기",
@@ -79,56 +99,72 @@
     "location": "A장 오른쪽 네번째 칸",
     "description": "용액의 산성도와 염기성도(pH)를 정밀하게 측정하는 기기입니다.",
     "quantity": 1,
-    "precaution": "센서(전극) 부분이 마르지 않도록 증류수나 보관액에 관리하세요."
+    "precaution": "센서(전극) 부분이 마르지 않도록 증류수나 보관액에 관리하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=-N8sWueNl04",
+    "video_title": null
   },
   {
     "name": "플라스틱 통 (250ml)",
     "category": "보관용기",
     "location": "A장 오른쪽 다섯번째 칸",
     "description": "시료나 용액을 보관하는 250ml 용량의 플라스틱 용기입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=XdA4I0qT-gs",
+    "video_title": "[플라스틱에 대한 착각] 배달용기 대부분 재활용?…직접 실험해보니 [MBN 종합뉴스]"
   },
   {
     "name": "스포이드",
     "category": "실험기구",
     "location": "B장 왼쪽 첫번째 칸",
     "description": "소량의 액체를 한 방울씩 떨어뜨리거나 옮길 때 사용하는 기구입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=dxsa2j1o2F4",
+    "video_title": null
   },
   {
     "name": "뷰렛 클램프",
     "category": "실험기구",
     "location": "B장 왼쪽 두번째 칸",
     "description": "스탠드에 뷰렛을 수직으로 고정하는 클램프입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=iV9DIdclLwo",
+    "video_title": "[실험기구 조작법] 뷰렛"
   },
   {
     "name": "철제 스탠드",
     "category": "실험기구",
     "location": "B장 왼쪽 세번째 칸",
     "description": "클램프나 링을 연결해 실험 기구를 고정하는 지지대입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=iV9DIdclLwo",
+    "video_title": "[실험기구 조작법] 뷰렛"
   },
   {
     "name": "글리세린",
     "category": "시약/재료",
     "location": "B장 왼쪽 네번째 칸",
     "description": "점성이 있는 무색의 액체로 보습·윤활·용매 실험에 사용됩니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=sMmyP-r9hu8",
+    "video_title": "소문 실험실 : 은행 한 블록을 날려버린 액체? 니트로글리세린 실험"
   },
   {
     "name": "감자 전분",
     "category": "시약/재료",
     "location": "B장 왼쪽 네번째 칸",
     "description": "아이오딘 반응 등 녹말 검출 실험에 사용하는 전분입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=P5VQNPQnUzI",
+    "video_title": "반짝반짝 빛나는 감자전분 액체 괴물! 캐빈의 시크릿 과학 실험 놀이 l 캐리 앤 플레이"
   },
   {
     "name": "과즙 색소",
     "category": "시약/재료",
     "location": "B장 왼쪽 네번째 칸",
     "description": "색 변화 및 확산 실험 등에 사용하는 색소입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=h4twanZY4gY",
+    "video_title": "단무지에 첨가된 색소 비교실험!_채널A_먹거리X파일 65회"
   },
   {
     "name": "시트르산 (구연산)",
@@ -136,14 +172,18 @@
     "location": "B장 왼쪽 네번째 칸",
     "description": "약산성 물질로 중화 반응 및 기체 발생 실험에 사용됩니다.",
     "quantity": 1,
-    "precaution": "눈에 들어가지 않도록 주의하고, 들어갔을 경우 물로 충분히 씻어내세요."
+    "precaution": "눈에 들어가지 않도록 주의하고, 들어갔을 경우 물로 충분히 씻어내세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=_pBDEhn5938",
+    "video_title": "[엄마표놀이]엄마표과학놀이/citric acid+baking soda+water/화산놀이"
   },
   {
     "name": "실리콘 주걱",
     "category": "실험기구",
     "location": "B장 왼쪽 네번째 칸",
     "description": "고체 시료를 섞거나 용기에서 긁어낼 때 사용하는 주걱입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=rFKnN4C25qI",
+    "video_title": "화학자가 뽑은 주방 속 최악의 발암물질, 엄마가 매일 쓰고 있습니다 (강상욱 교수 2편)"
   },
   {
     "name": "호흡용 휴대산소",
@@ -151,21 +191,27 @@
     "location": "B장 왼쪽 다섯번째 칸",
     "description": "산소 관련 실험 및 비상용 휴대 산소 캔입니다.",
     "quantity": 1,
-    "precaution": "고압 가스이므로 화기 근처나 고온의 장소에 보관하지 마세요."
+    "precaution": "고압 가스이므로 화기 근처나 고온의 장소에 보관하지 마세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=uMPpuwsPEag",
+    "video_title": "[화학 실험실 안전] 8. 간이 산소호흡기"
   },
   {
     "name": "pH 테스터",
     "category": "측정기구",
     "location": "B장 왼쪽 네번째 칸",
     "description": "간편하게 용액의 pH를 측정하는 기기입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=-N8sWueNl04",
+    "video_title": null
   },
   {
     "name": "스탑콕",
     "category": "실험기구",
     "location": "B장 왼쪽 다섯번째 칸",
     "description": "액체나 기체의 흐름을 조절·차단하는 밸브 부품입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=8cbOCPcUcOY",
+    "video_title": "신과람쌤이 짚어주는 STOP! 과학도구 이야기 - 건전지"
   },
   {
     "name": "눈금 실린더",
@@ -173,7 +219,9 @@
     "location": "B장 오른쪽 첫번째 칸",
     "description": "액체의 부피를 정확하게 측정하는 원통형 기구입니다.",
     "quantity": 1,
-    "precaution": "가열 용도로 사용하지 말고, 넘어져 깨지지 않도록 주의하세요."
+    "precaution": "가열 용도로 사용하지 말고, 넘어져 깨지지 않도록 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=KxR22vsDdC4",
+    "video_title": null
   },
   {
     "name": "금속 열전도 비교 실험 장치",
@@ -181,7 +229,9 @@
     "location": "B장 오른쪽 두번째 칸",
     "description": "구리, 알루미늄, 철 등 금속 종류별 열전도 속도를 비교하는 장치입니다.",
     "quantity": 1,
-    "precaution": "가열 중 금속 봉이 매우 뜨거우므로 화상에 주의하세요."
+    "precaution": "가열 중 금속 봉이 매우 뜨거우므로 화상에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=qE087OCo-KU",
+    "video_title": "금속의 비열 측정 l 중등 과학 실험"
   },
   {
     "name": "Y자형 유리관",
@@ -189,49 +239,63 @@
     "location": "B장 오른쪽 세번째 칸",
     "description": "기체나 액체의 흐름을 두 갈래로 나누거나 합칠 때 사용하는 유리관입니다.",
     "quantity": 1,
-    "precaution": "고무관에 끼울 때 무리한 힘을 주어 부러지지 않도록 주의하세요."
+    "precaution": "고무관에 끼울 때 무리한 힘을 주어 부러지지 않도록 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=xp1HQHa-JQY",
+    "video_title": "실험3 전압, 전류 측정해보기"
   },
   {
     "name": "기체 발생 실험 장치",
     "category": "실험기구",
     "location": "B장 오른쪽 네번째 칸",
     "description": "화학 반응을 통해 기체를 생성하고 포집하는 실험 장치입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=YRj7xPCHxQs",
+    "video_title": "[아이스크림S] 과학실험_구름 발생 실험하기"
   },
   {
     "name": "pH 파우더",
     "category": "시약/재료",
     "location": "B장 오른쪽 네번째 칸",
     "description": "pH 미터기 교정용 표준 완충용액을 만들 때 사용하는 분말입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=giKisiNHePA",
+    "video_title": "[닥터수TV] 수소파우더 소개! (PH밸런스 조절 실험)"
   },
   {
     "name": "실리콘 튜브",
     "category": "실험기구",
     "location": "B장 오른쪽 네번째 칸",
     "description": "기체나 액체를 이동시키기 위해 연결하는 유연한 관입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=GLaZZR2EwBA",
+    "video_title": "[#안전요정안요] 안전한 과학실험을 위해! 안요😈가 알려주는 과학실 안전수칙! 🧪 | 안전한TV"
   },
   {
     "name": "고무관 주사기",
     "category": "실험기구",
     "location": "B장 오른쪽 네번째 칸",
     "description": "기체 포집이나 압력 실험에 고무관과 연결해 쓰는 주사기입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "스탠드 지지대",
     "category": "실험기구",
     "location": "B장 오른쪽 다섯번째 칸",
     "description": "철제 스탠드를 받치거나 고정하는 지지대 부품입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=TqXBOO8KVj0",
+    "video_title": "인기 노트북 거치대 다 써보고 내린 결론"
   },
   {
     "name": "혈청 분리기",
     "category": "실험기구",
     "location": "B장 오른쪽 네번째 칸",
     "description": "시료에서 성분을 분리하는 실험 장치입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=N766gq3TqkA",
+    "video_title": "실험실 필수템! 소형 원심분리기 디지털 혈청분석 혈액 실험용 속도/시간 조절 완벽 분석"
   },
   {
     "name": "1000ml 비커",
@@ -239,7 +303,9 @@
     "location": "C장 왼쪽 첫번째 칸",
     "description": "대량의 액체를 담거나 혼합·가열할 때 사용하는 1000ml 비커입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=mLTB8z0q4iI",
+    "video_title": "실험실 기본기 - 10. 분별깔때기"
   },
   {
     "name": "500ml비커",
@@ -247,7 +313,9 @@
     "location": "C장 왼쪽 두번째 칸",
     "description": "액체를 담거나 혼합할 때 사용하는 500ml 비커입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=iV9DIdclLwo",
+    "video_title": "[실험기구 조작법] 뷰렛"
   },
   {
     "name": "250ml비커",
@@ -255,21 +323,27 @@
     "location": "C장 왼쪽 세번째 칸",
     "description": "액체를 담거나 혼합할 때 사용하는 250ml 비커입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=_uPDMi0WINE",
+    "video_title": "삼덕 비커 활용법: 씨앗 발아부터 실험까지! (유리 비커 종류별 사용법)"
   },
   {
     "name": "홈판",
     "category": "실험기구",
     "location": "C장 왼쪽 네번째 칸",
     "description": "소량의 여러 용액을 담아 색상 변화나 앙금 생성 반응을 비교하는 판입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=mk4a9atdZe4",
+    "video_title": "홈판"
   },
   {
     "name": "플레이트",
     "category": "실험기구",
     "location": "C장 왼쪽 다섯번째 칸",
     "description": "시료 반응이나 배양 실험 등에 사용하는 평평한 판입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=g1UHiERk8j4",
+    "video_title": "[중1~] 핫플레이트"
   },
   {
     "name": "200ml 비커",
@@ -277,7 +351,9 @@
     "location": "C장 오른쪽 첫번째 칸",
     "description": "액체를 담거나 혼합할 때 사용하는 200ml 비커입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=zgyHStzGgYc",
+    "video_title": "실험도구를 알아요 | 뚝딱실험실 | 스포이트 | 비커 | 샬레 | 현미경 | 깨비키즈 KEBIKIDS"
   },
   {
     "name": "100ml 비커",
@@ -285,7 +361,9 @@
     "location": "C장 오른쪽 두번째 칸",
     "description": "액체를 담거나 혼합할 때 사용하는 100ml 비커입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=zgyHStzGgYc",
+    "video_title": "실험도구를 알아요 | 뚝딱실험실 | 스포이트 | 비커 | 샬레 | 현미경 | 깨비키즈 KEBIKIDS"
   },
   {
     "name": "50ml 비커",
@@ -293,21 +371,27 @@
     "location": "C장 오른쪽 세번째 칸",
     "description": "소량의 액체를 담거나 혼합할 때 사용하는 50ml 비커입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=zgyHStzGgYc",
+    "video_title": "실험도구를 알아요 | 뚝딱실험실 | 스포이트 | 비커 | 샬레 | 현미경 | 깨비키즈 KEBIKIDS"
   },
   {
     "name": "홈판",
     "category": "실험기구",
     "location": "C장 오른쪽 네번째 칸",
     "description": "소량의 시약 반응을 비교 관찰하는 홈판입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=mk4a9atdZe4",
+    "video_title": "홈판"
   },
   {
     "name": "스포이드",
     "category": "실험기구",
     "location": "C장 오른쪽 다섯번째 칸",
     "description": "소량의 액체를 옮기거나 떨어뜨릴 때 사용하는 스포이드입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=dxsa2j1o2F4",
+    "video_title": null
   },
   {
     "name": "100ml 원형플라스크 (소)",
@@ -315,7 +399,9 @@
     "location": "D장 왼쪽 첫번째 칸",
     "description": "열을 고르게 전달해 액체를 가열·반응시키는 100ml 원형 플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "유리발효관",
@@ -323,7 +409,9 @@
     "location": "D장 왼쪽 두번째 칸",
     "description": "효모 등의 발효 과정에서 생성되는 기체의 부피를 측정하는 유리관입니다.",
     "quantity": 1,
-    "precaution": "구조가 약하므로 세척 및 보관 시 파손에 주의하세요."
+    "precaution": "구조가 약하므로 세척 및 보관 시 파손에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=iVoxtJc8Br8",
+    "video_title": "효모의 이산화탄소 방출량 비교하기 l Real 과학 실험"
   },
   {
     "name": "50ml 삼각플라스크",
@@ -331,7 +419,9 @@
     "location": "D장 왼쪽 첫번째 칸",
     "description": "용액을 흔들어 섞거나 적정할 때 사용하는 50ml 삼각플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손에 주의하세요."
+    "precaution": "유리 파손에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=2Aa9n41Zm0E",
+    "video_title": "비이커사용"
   },
   {
     "name": "100ml 삼각플라스크",
@@ -339,7 +429,9 @@
     "location": "D장 왼쪽 첫번째 칸",
     "description": "용액을 흔들어 섞거나 반응시킬 때 사용하는 100ml 삼각플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손에 주의하세요."
+    "precaution": "유리 파손에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=3DYLWmbCR5s",
+    "video_title": "FK1160 삼각플라스크 Erlenmeyer Flask (DURAN) [한결랩서포트]"
   },
   {
     "name": "50ml 삼각플라스크",
@@ -347,7 +439,9 @@
     "location": "D장 왼쪽 두번째 칸",
     "description": "용액을 흔들어 섞거나 적정할 때 사용하는 50ml 삼각플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손에 주의하세요."
+    "precaution": "유리 파손에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=MEOS4SwpcCg",
+    "video_title": "중화 적정 l Real 과학 실험"
   },
   {
     "name": "200ml 원형 플라스크",
@@ -355,7 +449,9 @@
     "location": "D장 왼쪽 두번째 칸",
     "description": "액체를 균일하게 가열할 때 사용하는 200ml 원형 플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "100ml 원형 플라스크",
@@ -363,7 +459,9 @@
     "location": "D장 왼쪽 두번째 칸",
     "description": "액체를 균일하게 가열할 때 사용하는 100ml 원형 플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "1000ml 원형 플라스크",
@@ -371,7 +469,9 @@
     "location": "D장 왼쪽 세번째 칸",
     "description": "대량의 액체를 가열·증류할 때 사용하는 1000ml 원형 플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "500ml 원형 플라스크",
@@ -379,7 +479,9 @@
     "location": "D장 왼쪽 세번째 칸",
     "description": "액체를 가열·반응시킬 때 사용하는 500ml 원형 플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손 및 가열 시 화상에 주의하세요."
+    "precaution": "유리 파손 및 가열 시 화상에 주의하세요.",
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "하이라이트 전자레인지",
@@ -387,7 +489,9 @@
     "location": "D장 왼쪽 네번째 칸",
     "description": "시료나 용액을 가열할 때 사용하는 전열 기구입니다.",
     "quantity": 1,
-    "precaution": "사용 직후 상판 잔열로 인한 화상 및 화재에 각별히 주의하세요."
+    "precaution": "사용 직후 상판 잔열로 인한 화상 및 화재에 각별히 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=vTOiTH3PlPA",
+    "video_title": "쉐프전기렌지"
   },
   {
     "name": "1000ml 삼각플라스크",
@@ -395,7 +499,9 @@
     "location": "D장 오른쪽 첫번째 칸",
     "description": "대량의 용액을 혼합·보관할 때 사용하는 1000ml 삼각플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손에 주의하세요."
+    "precaution": "유리 파손에 주의하세요.",
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "500ml 삼각플라스크",
@@ -403,7 +509,9 @@
     "location": "D장 오른쪽 두번째 칸",
     "description": "용액을 혼합·적정할 때 사용하는 500ml 삼각플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손에 주의하세요."
+    "precaution": "유리 파손에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=3DYLWmbCR5s",
+    "video_title": "FK1160 삼각플라스크 Erlenmeyer Flask (DURAN) [한결랩서포트]"
   },
   {
     "name": "250ml 삼각플라스크",
@@ -411,63 +519,81 @@
     "location": "D장 오른쪽 세번째 칸",
     "description": "용액을 혼합·적정할 때 사용하는 250ml 삼각플라스크입니다.",
     "quantity": 1,
-    "precaution": "유리 파손에 주의하세요."
+    "precaution": "유리 파손에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=g4IagZVSmAQ",
+    "video_title": "[하.또.실] 무선 압력 센서를 활용한 '화학 반응의 양적 관계' 알아보기🧑‍🔬(시트르산과 탄산수소나트륨의 반응, 무선 압력 센서 사용법 알아보기, SPARKvue 사용하기)"
   },
   {
     "name": "간이분광기",
     "category": "광학/관측",
     "location": "D장 오른쪽 네번째 칸",
     "description": "빛의 스펙트럼을 간단하게 분해하여 관찰하는 도구입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=_y-dMLyLn_I",
+    "video_title": "빛의 스펙트럼! 간이 분광기 만들기 [두근두근2.0]"
   },
   {
     "name": "키즈 페인트",
     "category": "재료/소모품",
     "location": "D장 오른쪽 네번째 칸",
     "description": "표시나 모형 제작 등에 사용하는 페인트입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=oeELFAnQJTk",
+    "video_title": "무지개는 어떻게 만들어질까? | 지구와 우주 | rainbow | 프리즘 | 빛의 굴절 | 깨비키즈 KEBIKIDS"
   },
   {
     "name": "산도 측정지",
     "category": "측정기구",
     "location": "D장 오른쪽 네번째 칸",
     "description": "색 변화를 통해 용액의 산성도(pH)를 확인하는 시험지입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=-N8sWueNl04",
+    "video_title": "pH 미터기 사용법"
   },
   {
     "name": "디지털 온도계",
     "category": "측정기구",
     "location": "D장 오른쪽 다섯번째 칸",
     "description": "시료나 용액의 온도를 숫자로 측정하는 기기입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=jRQQkfjOalA",
+    "video_title": "온도계 사용법"
   },
   {
     "name": "집게",
     "category": "실험기구",
     "location": "D장 오른쪽 다섯번째 칸",
     "description": "실험 기구나 재료를 안전하게 잡는 도구입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=PtVsVRycrcI",
+    "video_title": "[과학실험 제작] SA 안전집게 2in1 터치 전기박사(목걸이형)"
   },
   {
     "name": "라텍스 장갑",
     "category": "안전장비",
     "location": "D장 오른쪽 다섯번째 칸",
     "description": "시약 및 오염으로부터 손을 보호하는 장갑입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=puXg7z8ceI0",
+    "video_title": "1  실험 안전 장비 착용"
   },
   {
     "name": "필름통&뚜껑",
     "category": "보관용기",
     "location": "E장 두번째 칸",
     "description": "소형 시료 보관 및 기체 압력 실험에 활용하는 통입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=UhTaDdDFjSU",
+    "video_title": "009. 발포정 필름통 폭발"
   },
   {
     "name": "비디오테이프",
     "category": "자료",
     "location": "E장 다섯번째 칸",
     "description": "실험 및 학습 참고용 영상 자료입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=B_0Raqv69lU",
+    "video_title": "그들이 양면테이프 위를 기어다닌 이유 [과학만사성 클립] / YTN사이언스"
   },
   {
     "name": "루페",
@@ -475,7 +601,9 @@
     "location": "E장 네번째 칸",
     "description": "작은 물체나 식물·암석 표면을 확대해 보는 돋보기입니다.",
     "quantity": 1,
-    "precaution": "루페로 태양을 절대 직접 보지 마세요."
+    "precaution": "루페로 태양을 절대 직접 보지 마세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=aoKZJMscC30",
+    "video_title": "Y샘 과학교실 - 자연관찰시 사용해요. 루페!"
   },
   {
     "name": "영구프레파라트",
@@ -483,7 +611,9 @@
     "location": "E장 다섯번째 칸",
     "description": "현미경 관찰을 위해 장기간 보존 처리된 생물 표본입니다.",
     "quantity": 1,
-    "precaution": "유리 슬라이드가 깨지지 않도록 가장자리를 잡고 다루세요."
+    "precaution": "유리 슬라이드가 깨지지 않도록 가장자리를 잡고 다루세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=t6BdfhQBaEo",
+    "video_title": "프레파라트 만들기"
   },
   {
     "name": "현미경",
@@ -491,28 +621,36 @@
     "location": "F장 첫번째, 두번째 칸",
     "description": "미세한 생물 구조나 세포를 확대해 관찰하는 광학 기기입니다.",
     "quantity": 1,
-    "precaution": "이동 시 한 손으로 손잡이를, 다른 손으로 밑판을 받쳐 드세요."
+    "precaution": "이동 시 한 손으로 손잡이를, 다른 손으로 밑판을 받쳐 드세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=fTaj94J81S0",
+    "video_title": null
   },
   {
     "name": "교반기",
     "category": "실험기구",
     "location": "F장 세번째 칸",
     "description": "용액을 일정 속도로 저어 균일하게 섞어주는 장치입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=XC4JDFgfrgM",
+    "video_title": "[CORETECH] 자력식가열교반기 MS300HS 사용법"
   },
   {
     "name": "LED 조명 확대경",
     "category": "광학/관측",
     "location": "F장 세번째, 네번째, 다섯번째 칸",
     "description": "조명이 내장되어 어두운 곳에서도 표본을 확대 관찰하는 기구입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=q_ulQYuCLW4",
+    "video_title": "폴드스코프 종이현미경을 더 밝게 볼 수 있는 LED 램프 사용법!"
   },
   {
     "name": "마이크로 교반기",
     "category": "실험기구",
     "location": "F장 세번째 칸",
     "description": "소량의 용액을 정밀하게 교반하는 소형 교반기입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=XC4JDFgfrgM",
+    "video_title": "[CORETECH] 자력식가열교반기 MS300HS 사용법"
   },
   {
     "name": "현미경",
@@ -520,28 +658,36 @@
     "location": "G장 첫번째 칸",
     "description": "세포 및 미세 구조 관찰용 현미경입니다.",
     "quantity": 1,
-    "precaution": "렌즈에 손대지 말고 이동 시 양손으로 받쳐 드세요."
+    "precaution": "렌즈에 손대지 말고 이동 시 양손으로 받쳐 드세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=fTaj94J81S0",
+    "video_title": null
   },
   {
     "name": "디지털 미니 현미경",
     "category": "광학/관측",
     "location": "G장 두번째 칸",
     "description": "화면으로 미세 구조를 확대·촬영할 수 있는 소형 디지털 현미경입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=LKMt9btPE2o",
+    "video_title": "놀라운 1000배율! 솔리드 휴대용 디지털 현미경 S-M29, 두피부터 자연까지!"
   },
   {
     "name": "현미경 광원장치",
     "category": "광학/관측",
     "location": "G장 두번째 칸",
     "description": "현미경 관찰 시 필요한 빛을 공급하는 조명 장치입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=4h-qbAUdD00",
+    "video_title": "아주 작은 걸 크게 보는 방법!  |  현미경송  |  과학송"
   },
   {
     "name": "현미경경조장치",
     "category": "광학/관측",
     "location": "G장 세번째 칸",
     "description": "현미경의 초점이나 관찰 조건을 조절하는 부속 장치입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "현미경",
@@ -549,14 +695,18 @@
     "location": "G장 세번째 칸",
     "description": "세포 및 미세 구조 관찰용 현미경입니다.",
     "quantity": 1,
-    "precaution": "렌즈에 손대지 말고 이동 시 양손으로 받쳐 드세요."
+    "precaution": "렌즈에 손대지 말고 이동 시 양손으로 받쳐 드세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=fTaj94J81S0",
+    "video_title": null
   },
   {
     "name": "시험관 거치대",
     "category": "실험기구",
     "location": "G장 다섯번째 칸",
     "description": "시험관을 세워 보관·건조하는 거치대입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=KY1z7FZoTPc",
+    "video_title": "실험실 기본기 - 11. 시험관 사용법"
   },
   {
     "name": "해부 기구 세트",
@@ -564,21 +714,27 @@
     "location": "G장 세번째 칸",
     "description": "생물 해부 실험에 필요한 핀셋, 가위, 메스 등의 세트입니다.",
     "quantity": 1,
-    "precaution": "날이 매우 날카로우므로 베임 및 찔림 사고에 각별히 주의하세요."
+    "precaution": "날이 매우 날카로우므로 베임 및 찔림 사고에 각별히 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=4pqyuT33mOU",
+    "video_title": "실체현미경 리뷰와 사용법 알아보기!"
   },
   {
     "name": "식초",
     "category": "시약/재료",
     "location": "H장 두번째 칸",
     "description": "아세트산을 포함한 산성 용액으로 중화·기체 발생 실험에 사용됩니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=aakFfJTQxvI",
+    "video_title": "STEAM_42_식초속에 들어간 달걀_Egg in vinegar_건빵박사1분실험"
   },
   {
     "name": "베이킹소다",
     "category": "시약/재료",
     "location": "H장 두번째 칸",
     "description": "탄산수소나트륨으로 산과 반응해 이산화탄소를 발생시키는 물질입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=cYWTxIoKcXM",
+    "video_title": "화산폭발 실험│키즈 과학 콘텐츠│방콕! 과학실험"
   },
   {
     "name": "과탄산소다",
@@ -586,7 +742,9 @@
     "location": "H장 두번째 칸",
     "description": "물과 반응해 산소와 과산화수소를 발생시키는 염기성 물질입니다.",
     "quantity": 1,
-    "precaution": "피부나 눈에 자극을 줄 수 있으니 장갑과 보안경을 착용하세요."
+    "precaution": "피부나 눈에 자극을 줄 수 있으니 장갑과 보안경을 착용하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=AnT6O8HGTt8",
+    "video_title": "구연산 & 베이킹소다 & 과탄산소다 + 식초반응 실험"
   },
   {
     "name": "대물렌즈",
@@ -594,7 +752,9 @@
     "location": "H장 세번째 칸",
     "description": "현미경에 장착해 관찰 대상을 1차 확대하는 렌즈입니다.",
     "quantity": 1,
-    "precaution": "표면이 긁히지 않도록 전용 렌즈 페이퍼로만 닦으세요."
+    "precaution": "표면이 긁히지 않도록 전용 렌즈 페이퍼로만 닦으세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=Xp_nS3fsl88",
+    "video_title": "[Matrixtopia] 성균관대 생명과학실험 1주차, 현미경과 파이펫 등 기구 사용법, 2020년"
   },
   {
     "name": "이산화티탄분말",
@@ -602,14 +762,18 @@
     "location": "H장 네번째 칸",
     "description": "광촉매 및 백색 안료 실험 등에 사용하는 분말 시약입니다.",
     "quantity": 1,
-    "precaution": "미세 분말을 흡입하지 않도록 마스크를 착용하세요."
+    "precaution": "미세 분말을 흡입하지 않도록 마스크를 착용하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=o70zkoveYRE",
+    "video_title": "다양한 빛 영역을 모두 흡수 가능한 이산화티타늄 광촉매 제조 방법 (이산화티타늄, 광촉매, 환기시스템)"
   },
   {
     "name": "함수결정포도당",
     "category": "시약/재료",
     "location": "H장 네번째 칸",
     "description": "베네딕트 반응 및 발효 실험에 사용하는 포도당 시약입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=2AtEw-NXNlQ",
+    "video_title": "포도당과 과당으로 분해되는 설탕, 어떻게 쓰일까 - (2015.10.14_557회 방송)_3대 식품논쟁 1편 설탕의 경고"
   },
   {
     "name": "에탄올 95%",
@@ -617,14 +781,18 @@
     "location": "H장 네번째 칸",
     "description": "소독, 탈색, DNA 추출 등 다양한 실험에 쓰이는 고농도 에탄올입니다.",
     "quantity": 1,
-    "precaution": "인화성이 매우 높으므로 화기 엄금 및 환기가 잘되는 곳에서 사용하세요."
+    "precaution": "인화성이 매우 높으므로 화기 엄금 및 환기가 잘되는 곳에서 사용하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=jxxJjCQsvDA",
+    "video_title": "물과 에탄올의 분리 가상실험"
   },
   {
     "name": "멸균생리식염수(염화나트륨)",
     "category": "시약/재료",
     "location": "H장 네번째 칸",
     "description": "세포 관찰 및 세척 시 삼투압을 유지하기 위해 사용하는 용액입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=RIR6BdT03hQ",
+    "video_title": "멸균생리식염수 활용법: 실험부터 렌즈 세정까지! (총정리)"
   },
   {
     "name": "염화나트륨+에탄올",
@@ -632,21 +800,27 @@
     "location": "H장 네번째 칸",
     "description": "혼합 실험용 염화나트륨과 에탄올 용액입니다.",
     "quantity": 1,
-    "precaution": "인화성 물질(에탄올)이 포함되어 있으므로 화기에 주의하세요."
+    "precaution": "인화성 물질(에탄올)이 포함되어 있으므로 화기에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=AoeaJdX3cnE",
+    "video_title": "[2학년 화학실험] 물과 에탄올의 분리 본실험"
   },
   {
     "name": "식용색소(8색)",
     "category": "시약/재료",
     "location": "H장 네번째 칸",
     "description": "용액의 확산, 삼투압, 밀도 층 실험에 사용하는 색소입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=arYdenwLRX4",
+    "video_title": "Is it Possible to Take The Color Out of Food? Amazing Colorless Food Experiment!"
   },
   {
     "name": "이스트",
     "category": "시약/재료",
     "location": "H장 네번째 칸",
     "description": "알코올 발효 및 세포 호흡 실험에 사용하는 효모입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=sPmFGNTtCGA",
+    "video_title": "빵 발효시키기 전에 꼭 보세요! 이스트 살았나 죽었나 확인하는 방법! | 클베리 Chloe's Bakery"
   },
   {
     "name": "수단3용액",
@@ -654,7 +828,9 @@
     "location": "H장 다섯번째 칸",
     "description": "지방(지질) 성분을 선홍색으로 검출하는 지시약입니다.",
     "quantity": 1,
-    "precaution": "피부나 옷에 묻으면 잘 지워지지 않으므로 장갑을 착용하세요."
+    "precaution": "피부나 옷에 묻으면 잘 지워지지 않으므로 장갑을 착용하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=PxKVY-tEFJ4",
+    "video_title": "영양소 검출 실험 안내 영상"
   },
   {
     "name": "뷰렛용액",
@@ -662,7 +838,9 @@
     "location": "H장 다섯번째 칸",
     "description": "단백질을 보라색으로 검출하는 지시약입니다.",
     "quantity": 1,
-    "precaution": "강염기 성분(수산화나트륨)이 포함되어 있으므로 피부 접촉에 주의하세요."
+    "precaution": "강염기 성분(수산화나트륨)이 포함되어 있으므로 피부 접촉에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=iV9DIdclLwo",
+    "video_title": "[실험기구 조작법] 뷰렛"
   },
   {
     "name": "베네딕트용액",
@@ -670,7 +848,9 @@
     "location": "H장 다섯번째 칸",
     "description": "포도당 등 환원당을 가열하여 황적색으로 검출하는 지시약입니다.",
     "quantity": 1,
-    "precaution": "가열 반응이 필요하므로 화상 및 용액 튐에 주의하세요."
+    "precaution": "가열 반응이 필요하므로 화상 및 용액 튐에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=fycINcH4EVU",
+    "video_title": "일상생활 속 당 검출하기!(베네딕트 반응 실험)"
   },
   {
     "name": "아이오딘요오드화칼륨",
@@ -678,7 +858,9 @@
     "location": "H장 다섯번째 칸",
     "description": "녹말을 청람색으로 검출하는 지시약입니다.",
     "quantity": 1,
-    "precaution": "피부 착색 및 자극을 유발할 수 있으니 보안경과 장갑을 착용하세요."
+    "precaution": "피부 착색 및 자극을 유발할 수 있으니 보안경과 장갑을 착용하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=Xlzcvdt73Nc",
+    "video_title": "과산화수소와 세제가 요오드화칼륨을 만나면? / YTN 사이언스"
   },
   {
     "name": "글루건",
@@ -686,7 +868,9 @@
     "location": "I장 두번째 칸",
     "description": "모형 제작 및 부품을 접착할 때 사용하는 전동 접착 도구입니다.",
     "quantity": 1,
-    "precaution": "노즐과 녹은 글루가 매우 뜨거우므로 화상에 주의하세요."
+    "precaution": "노즐과 녹은 글루가 매우 뜨거우므로 화상에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=rB3ZgikOwjw",
+    "video_title": "접착기구 '글루건' 화상 주의...\"식는 데 30분 걸려\" / YTN 사이언스"
   },
   {
     "name": "전기 인두",
@@ -694,7 +878,9 @@
     "location": "I장 두번째 칸",
     "description": "전자 부품의 납땜 작업에 사용하는 가열 도구입니다.",
     "quantity": 1,
-    "precaution": "인두 팁이 매우 뜨거우므로 화상과 화재에 각별히 주의하고 환기하세요."
+    "precaution": "인두 팁이 매우 뜨거우므로 화상과 화재에 각별히 주의하고 환기하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=8cbOCPcUcOY",
+    "video_title": "신과람쌤이 짚어주는 STOP! 과학도구 이야기 - 건전지"
   },
   {
     "name": "레이저 조각기",
@@ -702,28 +888,36 @@
     "location": "I장 두번째 칸",
     "description": "나무나 아크릴 등에 레이저로 도안을 새기는 장비입니다.",
     "quantity": 1,
-    "precaution": "작동 중 보안경을 착용하고 연기 흡입 및 화재에 주의하세요."
+    "precaution": "작동 중 보안경을 착용하고 연기 흡입 및 화재에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=_dWKPDfBA7s",
+    "video_title": "2022 서울융합과학메이커축제_레이저 커팅 제품 조립 체험(구로중)"
   },
   {
     "name": "나무 판자",
     "category": "재료/소모품",
     "location": "I장 두번째 칸",
     "description": "구조물이나 실험 장치 제작에 사용하는 목재입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=oJzoajxwpHQ",
+    "video_title": "[이지 사이언스] 나무를 베자?!/ 폐목재에서 친환경 연료로 / 드론, 뜨겁게 날다 / YTN DMB"
   },
   {
     "name": "각종 나사",
     "category": "재료/소모품",
     "location": "I장 두번째 칸",
     "description": "장치 조립 및 고정용 나사 모음입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=rFnH7FYn_wY",
+    "video_title": "철로 된 물체로 나침반을 만들어 볼까요? 초등3학년 과학, 실험, 인강"
   },
   {
     "name": "베이킹 파우더",
     "category": "시약/재료",
     "location": "I장 네번째 칸",
     "description": "산-염기 반응 및 기체 발생 실험에 사용하는 팽창제입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=yAby3lq73RE",
+    "video_title": "구연산과 베이킹 파우더를 섞으면 어떻게 될까요 – 재미있는 실험"
   },
   {
     "name": "에그칼",
@@ -731,28 +925,36 @@
     "location": "I장 네번째 칸",
     "description": "절단 작업에 사용하는 소형 칼입니다.",
     "quantity": 1,
-    "precaution": "칼날이 날카로우므로 손을 베이지 않도록 주의하세요."
+    "precaution": "칼날이 날카로우므로 손을 베이지 않도록 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=x-9DIzY0t9Q",
+    "video_title": "과학실험 하와이 - 32회, 전자레인지 실험_#005"
   },
   {
     "name": "숯",
     "category": "시약/재료",
     "location": "I장 네번째 칸",
     "description": "흡착, 여과, 간이 전지 실험 등에 사용하는 탄소 재료입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=er-KQ6woHPE",
+    "video_title": "숯으로 전지를 만들 수 있을까? '숯 전지 참키트' 【참사이언스몰】"
   },
   {
     "name": "교육용 로봇",
     "category": "로봇/코딩",
     "location": "I장 다섯번째 칸",
     "description": "프로그래밍 및 제어 실습에 사용하는 교육용 로봇입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=tOHJdQJeRyI",
+    "video_title": "(과학학급체험) 초등 3학년 공기로 움직이는 로봇팔 만들기🤖"
   },
   {
     "name": "쇠구슬",
     "category": "실험기구",
     "location": "I장 다섯번째 칸",
     "description": "충돌, 운동량, 낙하 실험에 사용하는 금속 구슬입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=ynRF7y_KvKM",
+    "video_title": "[한생연 과학프로젝트 실험실 KIT - 융합] - 거꾸로 가는 구슬, 자기부상 펜"
   },
   {
     "name": "루미놀 검사키트",
@@ -760,7 +962,9 @@
     "location": "J장 첫번째 칸",
     "description": "혈흔 감식 원리(화학 발광)를 탐구하는 키트입니다.",
     "quantity": 1,
-    "precaution": "어두운 곳에서 진행하며 시약이 눈이나 피부에 닿지 않게 하세요."
+    "precaution": "어두운 곳에서 진행하며 시약이 눈이나 피부에 닿지 않게 하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=_7AZv7BvN1Y",
+    "video_title": "[하.또.실] 화학 발광!? 그게 뭔데?? 루미놀 반응 알아보기(Luminol reaction, 루미놀 반응 화학 실험)"
   },
   {
     "name": "진공실험장치",
@@ -768,7 +972,9 @@
     "location": "J장 첫번째 칸",
     "description": "감압 환경에서의 물리·화학 현상을 관찰하는 장치입니다.",
     "quantity": 1,
-    "precaution": "감압 시 용기 파손 위험이 있으므로 균열을 미리 확인하세요."
+    "precaution": "감압 시 용기 파손 위험이 있으므로 균열을 미리 확인하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=jKlSPtPLZ4A",
+    "video_title": "'진공펌프 · 아스피레이터 · 흡인병' 사용 방법 알아보기! 【참사이언스몰】"
   },
   {
     "name": "지문 찾기 키트",
@@ -776,14 +982,18 @@
     "location": "J장 두번째 칸",
     "description": "과학수사 원리를 이용해 지문을 채취·관찰하는 키트입니다.",
     "quantity": 1,
-    "precaution": "분말을 흡입하지 않도록 주의하세요."
+    "precaution": "분말을 흡입하지 않도록 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=uNp2Q3v1Z1I",
+    "video_title": "한민고BIOS | 생명과학 기본실험 배우기_(3)천연항생물질 확인실험 (디스크확산법을 이용하여)"
   },
   {
     "name": "각종 실리콘틀",
     "category": "실험기구",
     "location": "J장 두번째 칸",
     "description": "비누, 젤, 석고 등을 굳혀 성형할 때 사용하는 틀입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=EkdIcEHU8P0",
+    "video_title": "[핫클립] 밀도가 다른 용액을 활용한 셀로판지 삼투 실험 / YTN 사이언스"
   },
   {
     "name": "전기분해(간이식)",
@@ -791,14 +1001,18 @@
     "location": "J장 두번째 칸",
     "description": "전기를 이용해 수용액이나 물을 분해하는 간이 실험 장치입니다.",
     "quantity": 1,
-    "precaution": "수소 기체 발생 시 불꽃을 가까이 대지 마세요."
+    "precaution": "수소 기체 발생 시 불꽃을 가까이 대지 마세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=QABSvYjGVcY",
+    "video_title": "Cá voi xanh thực ra vẫn chưa phải sinh vật lớn nhất?"
   },
   {
     "name": "구멍 뚫린 플라스틱컵",
     "category": "재료/소모품",
     "location": "J장 두번째 칸",
     "description": "여과나 수경재배 실험 등에 활용하는 컵입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=GK57qZxzpNc",
+    "video_title": "(오디오북) AI가 낯선 당신을 위한 첫 번째 수업"
   },
   {
     "name": "나무 꼬치",
@@ -806,7 +1020,9 @@
     "location": "J장 세번째 칸",
     "description": "모형 제작이나 시료 저어주기 등에 사용하는 나무 막대입니다.",
     "quantity": 1,
-    "precaution": "끝이 뾰족하므로 찔리지 않도록 주의하세요."
+    "precaution": "끝이 뾰족하므로 찔리지 않도록 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=OdaDsK3Pnlg",
+    "video_title": "믿기 힘든 반전 과학 실험 3가지! 🤯 (안 터지는 풍선 · 딱딱한 액체 · 가라앉는 귤)"
   },
   {
     "name": "다니엘 전지",
@@ -814,21 +1030,27 @@
     "location": "J장 세번째 칸",
     "description": "구리와 아연의 산화·환원 반응을 이용한 화학 전지 실험 장치입니다.",
     "quantity": 1,
-    "precaution": "전해질 용액(황산구리 등)이 피부에 닿지 않게 주의하고 폐수로 분리 배출하세요."
+    "precaution": "전해질 용액(황산구리 등)이 피부에 닿지 않게 주의하고 폐수로 분리 배출하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=hPPH-Bnyuv0",
+    "video_title": "[하.또.실] 쉽게 배우는 화학 전지 실험: 볼타 전지와 다니엘 전지🔋🔋 (각 전극에서 나타난 반응 알아보기, 표준 전지 전위 계산해보기)"
   },
   {
     "name": "액자",
     "category": "보관/전시",
     "location": "J장 세번째 칸",
     "description": "표본이나 결과물을 전시하는 액자입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=rTH8eUjIqdo",
+    "video_title": "[사이언스존] AI 오토페인팅액자-머신러닝 실험 영상"
   },
   {
     "name": "풍선 세트",
     "category": "재료/소모품",
     "location": "J장 네번째 칸",
     "description": "기체 발생량 확인 및 압력·탄성 실험에 사용하는 풍선입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=8RSfJE3oijI",
+    "video_title": "워터파워미니 미니풍선실험(공기압축)"
   },
   {
     "name": "수족관 전자용품",
@@ -836,14 +1058,18 @@
     "location": "J장 네번째 칸",
     "description": "수생태계 관찰 및 수질 순환 실험용 기포기·펌프 등입니다.",
     "quantity": 1,
-    "precaution": "물기 있는 손으로 전원 플러그를 만지지 마세요."
+    "precaution": "물기 있는 손으로 전원 플러그를 만지지 마세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=PNgUqwKxsaM",
+    "video_title": "레드씨 해수 굴절 염도계"
   },
   {
     "name": "수경재배 용품",
     "category": "실험기구",
     "location": "J장 네번째 칸",
     "description": "흙 없이 물과 양액으로 식물을 키우는 실험 용품입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=P-ykWpFHgi8",
+    "video_title": "[FARMUP - 3화]  모종으로 수경재배 모의 실험을 해보자!🎋🎋그린캠퍼스 실천을 위한 수경재배 스마트파밍 기술개발 연구"
   },
   {
     "name": "캠핑릴선",
@@ -851,7 +1077,9 @@
     "location": "J장 다섯번째 칸",
     "description": "야외나 멀리 있는 콘센트에서 전력을 끌어오는 연장선입니다.",
     "quantity": 1,
-    "precaution": "고전력 사용 시 전선을 완전히 풀어서 과열을 방지하세요."
+    "precaution": "고전력 사용 시 전선을 완전히 풀어서 과열을 방지하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=KfJXCMccI0g",
+    "video_title": "자연을 만끽하는 캠핑 이제는 과학적으로 즐긴다 / YTN 사이언스"
   },
   {
     "name": "유리실린더 500ml",
@@ -859,7 +1087,9 @@
     "location": "K장 첫번째 칸",
     "description": "500ml 용량의 액체 부피를 측정하는 유리 실린더입니다.",
     "quantity": 1,
-    "precaution": "넘어져 깨지지 않도록 주의하세요."
+    "precaution": "넘어져 깨지지 않도록 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=KxR22vsDdC4",
+    "video_title": null
   },
   {
     "name": "세공용 버너(토치겸용)",
@@ -867,49 +1097,63 @@
     "location": "K장 첫번째 칸",
     "description": "유리관 가공 및 고온 가열에 사용하는 버너입니다.",
     "quantity": 1,
-    "precaution": "고온 불꽃으로 인한 화상 및 화재에 각별히 주의하고 가스 밸브를 잠그세요."
+    "precaution": "고온 불꽃으로 인한 화상 및 화재에 각별히 주의하고 가스 밸브를 잠그세요.",
+    "youtube_url": null,
+    "video_title": null
   },
   {
     "name": "분자구조모형 조립세트",
     "category": "모형",
     "location": "K장 두번째 칸",
     "description": "원자 간 결합과 분자의 입체 구조를 조립해 보는 모형 세트입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=2HOggG-9uak",
+    "video_title": "41 삼평중 과학탐구반 3D펜으로 다양한 분자구조 만들기"
   },
   {
     "name": "다이아몬드 결정 구조 모형1",
     "category": "모형",
     "location": "K장 두번째 칸",
     "description": "탄소 원자의 정사면체 공유 결합 구조를 보여주는 모형입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=fiD_m5ZNvh0",
+    "video_title": "고등학교 화학 실험 한 번에 끝내기"
   },
   {
     "name": "허브티백",
     "category": "시약/재료",
     "location": "K장 두번째 칸",
     "description": "천연 지시약 및 추출·확산 실험에 사용하는 재료입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=fe4PrH5aHDY",
+    "video_title": "원래 티백은 조나단처럼 뜯어서 사용하도록 만들어졌다?｜크랩"
   },
   {
     "name": "실린더",
     "category": "실험기구",
     "location": "K장 두번째 칸",
     "description": "액체 부피 측정 및 기체 실험에 사용하는 실린더입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=KxR22vsDdC4",
+    "video_title": "실험실 기본기 - 2. 눈금실린더 사용법"
   },
   {
     "name": "각종 컵",
     "category": "보관용기",
     "location": "K장 네번째 칸",
     "description": "간이 실험 및 시료 분배에 사용하는 컵 모음입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=T-lNA42hbS0",
+    "video_title": "(충격적인 연구 결과 발표!!) 이렇게 생긴 일회용 종이컵 절대 쓰지 마세요!! 독을 먹는 겁니다."
   },
   {
     "name": "분자구조모형 조립세트2",
     "category": "모형",
     "location": "K장 네번째 칸",
     "description": "분자의 입체 구조 및 화학 결합 학습용 조립 세트입니다.",
-    "quantity": 1
+    "quantity": 1,
+    "youtube_url": "https://www.youtube.com/watch?v=yxyMlCf4-Ow",
+    "video_title": "고2 화학 분자구조(모형으로 설명) 중간고사 대비"
   },
   {
     "name": "알루미늄 용기",
@@ -917,7 +1161,9 @@
     "location": "K장 다섯번째 칸",
     "description": "열전도 및 가열·증발 실험에 사용하는 금속 용기입니다.",
     "quantity": 1,
-    "precaution": "가열 후 매우 뜨거우므로 집게를 사용하세요."
+    "precaution": "가열 후 매우 뜨거우므로 집게를 사용하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=pgMzWS9vwFo",
+    "video_title": "알루미늄 용융실험 #2"
   },
   {
     "name": "향수 제작세트",
@@ -925,6 +1171,8 @@
     "location": "K장 다섯번째 칸",
     "description": "에센셜 오일과 에탄올 등을 혼합해 향수를 만드는 키트입니다.",
     "quantity": 1,
-    "precaution": "에탄올 등 인화성 물질이 포함될 수 있으니 화기에 주의하세요."
+    "precaution": "에탄올 등 인화성 물질이 포함될 수 있으니 화기에 주의하세요.",
+    "youtube_url": "https://www.youtube.com/watch?v=FhrhuGCPN_s",
+    "video_title": "간이 소화기 만들기"
   }
 ]
