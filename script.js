@@ -310,7 +310,7 @@ function readEquipmentFile(path) {
   });
 }
 
-Promise.all([readEquipmentFile("data/biochem_with_videos.json"), readEquipmentFile("data/physgeo_with_videos.json")])
+Promise.all([readEquipmentFile("data/biochem.json"), readEquipmentFile("data/physgeo.json")])
   .then(([bioItems, physicsItems]) => {
     state.datasets = { biochem: bioItems, physgeo: physicsItems };
     renderCounts();
